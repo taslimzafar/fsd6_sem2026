@@ -22,3 +22,5 @@ const updateFile = async (path, id, data) => {
    
 }
 updateFile(222, {firstName:"abc",lastname :"xyz"});update
+
+//  Status is Updated
